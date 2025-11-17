@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page Title</title>
+</head>
+<meta name="robots" content="index, follow">
+
+<meta name="googlebot" content="index, follow">
+
+<meta name="bingbot" content="index, follow">
+<body>
+
+<h1>This is a Heading</h1>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bubble Tea Supplier – Yiouyi101 | Premium Boba Ingredients</title>
+  <meta name="description" content="Yiouyi101 is a trusted bubble tea supplier offering tapioca pearls, popping boba, flavored powders, syrups, tea leaves, packaging and wholesale solutions." />
+  <link rel="canonical" href="https://yiouyi101.com" />
+  <meta name="keywords" content="bubble tea supplier, boba supplier, tapioca pearls, popping boba, bubble tea ingredients, yiouyi101" />
+  <meta name="author" content="Yiouyi101" />
+
+  <!-- Basic styling -->
+  <style>
+    :root{
+      --bg:#fafafa; --card:#fff; --accent:#1e88e5; --text:#111;
+      --radius:10px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:28px;
+    }
+    .container{
+      max-width:920px;
+      margin:0 auto;
+    }
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:0 8px 30px rgba(12,20,30,0.06);
+      padding:26px;
+    }
+    header h1{
+      margin:0 0 8px 0;
+      font-size:1.75rem;
+    }
+    .meta{
+      color:#555;
+      font-size:0.95rem;
+      margin-bottom:18px;
+    }
+    h2{margin-top:18px}
+    ul{margin:8px 0 16px 20px}
+    a{
+      color:var(--accent);
+      text-decoration:none;
+    }
+    a:hover{text-decoration:underline}
+    .cta{
+      display:inline-block;
+      margin-top:18px;
+      padding:10px 16px;
+      border-radius:8px;
+      background:var(--accent);
+      color:#fff;
+      text-decoration:none;
+      font-weight:600;
+    }
+    footer{
+      margin-top:20px;
+      color:#666;
+      font-size:0.9rem;
+    }
+    @media(min-width:960px){
+      .content-grid{display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start;}
+      .sidebar{background:#fbfdff;padding:14px;border-radius:8px}
+    }
+  </style>
+
+  <!-- JSON-LD structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Bubble Tea Supplier – Yiouyi101 | Premium Boba Ingredients",
+    "description": "Yiouyi101 is a trusted bubble tea supplier offering tapioca pearls, popping boba, flavored powders, syrups, tea leaves, packaging and wholesale solutions.",
+    "author": {
+      "@type": "Organization",
+      "name": "Yiouyi101",
+      "url": "https://yiouyi101.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Yiouyi101",
+      "url": "https://yiouyi101.com"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://yiouyi101.com"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <article class="card" aria-labelledby="page-title">
+      <header>
+        <h1 id="page-title">Bubble Tea Supplier – Your Trusted Partner for Quality Ingredients</h1>
+        <div class="meta">Published by <strong>Yiouyi101</strong> • <span>Bubble Tea Ingredients • Boba • Wholesale</span></div>
+      </header>
+
+      <div class="content-grid">
+        <div class="main">
+          <p>
+            Bubble tea has become one of the fastest-growing drink trends around the world. From classic milk tea to fruity flavors, the demand for bubble tea shops and cafés is increasing every day. To run a successful bubble tea business, one of the most important things you need is a <strong>reliable bubble tea supplier</strong> who provides high-quality ingredients, consistent taste, and fast delivery.
+          </p>
+
+          <p>
+            If you are looking for a trusted supplier, <a href="https://yiouyi101.com" target="_blank" rel="noopener noreferrer">yiouyi101.com</a> is one of the leading names in the bubble tea industry, offering premium products for businesses of all sizes.
+          </p>
+
+          <h2>Why Choosing the Right Bubble Tea Supplier Matters</h2>
+          <p>
+            Selecting a good bubble tea supplier can make or break your business. Here’s why it is important:
+          </p>
+          <ul>
+            <li><strong>Consistent Taste & Quality:</strong> A reliable supplier ensures high-quality powders, syrups, and toppings so your drinks taste the same every day.</li>
+            <li><strong>Cost-Effective Ingredients:</strong> Wholesale pricing helps reduce cost per cup and increase profit margins.</li>
+            <li><strong>Fast & Reliable Delivery:</strong> A professional supplier ensures that your stock never runs out, keeping operations smooth.</li>
+            <li><strong>Wide Product Range:</strong> From milk tea powders to popping boba and tea leaves, a complete supplier gives you everything in one place.</li>
+          </ul>
+
+          <h2>Essential Products from a Good Bubble Tea Supplier</h2>
+          <p>Every bubble tea business needs a set of core ingredients and supplies:</p>
+          <ul>
+            <li><strong>Milk Tea Powders & Flavor Powders</strong> — classic milk tea, taro, matcha, chocolate, strawberry, mango, and more.</li>
+            <li><strong>Toppings</strong> — tapioca pearls, popping boba, jelly toppings, pudding.</li>
+            <li><strong>Fresh Tea Leaves</strong> — black tea, green tea, jasmine, oolong.</li>
+            <li><strong>Syrups & Sweeteners</strong> — fruit syrups, brown sugar syrup, honey, fructose.</li>
+            <li><strong>Packaging & Supplies</strong> — cups, lids, straws, sealing film, and accessories.</li>
+          </ul>
+
+          <h2>Why Choose Yiouyi as Your Bubble Tea Supplier?</h2>
+          <p>
+            <a href="https://yiouyi101.com" target="_blank" rel="noopener noreferrer">Yiouyi101</a> is known for providing high-quality bubble tea ingredients with professional service. Key benefits include:
+          </p>
+          <ul>
+            <li><strong>High-Quality Products:</strong> Ingredients tested for taste, freshness, and food safety.</li>
+            <li><strong>Huge Variety:</strong> Multiple flavors, toppings, and packaging — everything in one place.</li>
+            <li><strong>Bulk & Wholesale Pricing:</strong> Ideal for small cafés, large chains, and resellers.</li>
+            <li><strong>International Shipping:</strong> Delivery options for customers worldwide.</li>
+            <li><strong>Trusted by Shops:</strong> Many bubble tea businesses use Yiouyi supplies to maintain consistency and quality.</li>
+          </ul>
+
+          <h2>Final Thoughts</h2>
+          <p>
+            Finding the right <strong>bubble tea supplier</strong> is the first step to building a successful bubble tea brand. With a trusted partner like <a href="https://yiouyi101.com" target="_blank" rel="noopener noreferrer">yiouyi101.com</a>, you get reliable ingredients, excellent quality, and professional support for your business.
+          </p>
+
+          <p><a class="cta" href="https://yiouyi101.com" target="_blank" rel="noopener noreferrer">Visit yiouyi101.com</a></p>
+        </div>
+
+        <aside class="sidebar" aria-labelledby="sidebar-title">
+          <h3 id="sidebar-title">Quick Details</h3>
+          <p><strong>Products:</strong> Tapioca pearls, popping boba, powders, syrups, tea leaves, packaging.</p>
+          <p><strong>Services:</strong> Bulk supply, private labeling, OEM/ODM, international shipping.</p>
+          <p><strong>Ideal for:</strong> Cafés, bubble tea shops, resellers, franchises.</p>
+          <p><strong>Website:</strong> <a href="https://yiouyi101.com" target="_blank" rel="noopener noreferrer">yiouyi101.com</a></p>
+        </aside>
+      </div>
+
+      <footer>
+        <small>© <strong>Yiouyi101</strong>. All rights reserved. Article written for informational purposes.</small>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
